@@ -1,0 +1,15 @@
+apiVersion: 1
+providers:
+  - name: 'Prometheus'
+    type: datasources
+    orgId: 1
+    folder: ''
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: true
+    editable: true
+    version: 1
+    basicAuth: false
+    jsonData:
+      timeInterval: "15s"
