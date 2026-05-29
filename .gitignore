@@ -1,0 +1,17 @@
+# Docker Compose files
+docker-compose.yml
+docker-compose.override.yml
+
+# Volumes & data
+prometheus_data/
+grafana_data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tmp
